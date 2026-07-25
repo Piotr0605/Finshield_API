@@ -180,7 +180,6 @@ SQL_ECHO=false
 CORS_ORIGINS=http://localhost:3000,http://localhost:5173,http://127.0.0.1:3000
 ```
 
-> **Note:** `.env` is not committed to the repository. Never embed real API keys in source code.
 
 ### 4. Database migrations
 
